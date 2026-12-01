@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Book your visit with DEMO Dental Studio across our three clinics in Edakkara, Nilambur, and Perinthalmanna.">
+  <meta name="theme-color" content="#0c2b2d">
+  <title>Book your visit | DEMO Dental Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dental">
+  <div class="top">
+    <span>A FICTIONAL BRAND · A REAL DESIGN EXPERIENCE</span>
+    <span>✧</span>
+    <span>EDAKKARA · NILAMBUR · PERINTHALMANNA</span>
+  </div>
+
+  <header>
+    <nav class="wrap">
+      <a href="index.html" class="logo" aria-label="DEMO Dental home">
+        <span class="mark">✧</span>
+        <span class="brand">DEMO<small>DENTAL STUDIO</small></span>
+      </a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#locations">Locations</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html" aria-current="page" class="btn">Book a visit ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="pagebanner wrap">
+      <a href="index.html">Home</a><span> / Book your visit</span>
+    </div>
+
+    <!-- MAIN CONTACT & BOOKING FORM -->
+    <section id="contact" style="padding-top:20px;">
+      <div class="wrap contact">
+        <div>
+          <span class="eyebrow">Your Next Chapter Starts Here</span>
+          <h2>Let’s find<br>your <em>smile.</em></h2>
+          <p>Choose your preferred clinic branch, select a treatment, and tell us a little about your visit. Experience our seamless booking consultation below.</p>
+          
+          <div class="contactbox">
+            <strong>PRIMARY FLAGSHIP STUDIO · EDAKKARA</strong>
+            Demo Studio, Example Lane, Edakkara, Kerala 679331<br>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Edakkara,+Kerala+679331" target="_blank" rel="noopener noreferrer" style="color:var(--accent-dark); font-weight:600;">Get Directions ↗</a>
+
+            <strong>SMILE AESTHETICS CENTRE · NILAMBUR</strong>
+            Main Town Square, College Road, Nilambur, Kerala 679329<br>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Nilambur,+Kerala+679329" target="_blank" rel="noopener noreferrer" style="color:var(--accent-dark); font-weight:600;">Get Directions ↗</a>
+
+            <strong>RESTORATIVE SUITE · PERINTHALMANNA</strong>
+            Calicut Road, Near Bypass Junction, Perinthalmanna, Kerala 679322<br>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Perinthalmanna,+Kerala+679322" target="_blank" rel="noopener noreferrer" style="color:var(--accent-dark); font-weight:600;">Get Directions ↗</a>
+
+            <strong>OPENING HOURS</strong>
+            Monday–Saturday · 9:00 AM–7:00 PM (Nilambur: 9:30 AM–6:30 PM)
+
+            <strong>CENTRAL APPOINTMENT DESK</strong>
+            <a href="tel:+917907077376">+91 79070 77376</a><br>
+            <a href="mailto:hello@demo.example">hello@demo.example</a>
+          </div>
+        </div>
+
+        <form id="bookingform">
+          <label>Your full name *
+            <input name="name" autocomplete="name" required placeholder="e.g. Anjali Nair">
+          </label>
+          <label>Email address *
+            <input name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+          </label>
+          <label>Preferred clinic location *
+            <select name="branch" id="branch" required>
+              <option value="edakkara">Edakkara Studio (Flagship)</option>
+              <option value="nilambur">Nilambur Centre (Smile Aesthetics)</option>
+              <option value="perinthalmanna">Perinthalmanna Suite (Restorative)</option>
+            </select>
+          </label>
+          <label>Service of interest *
+            <select name="service" id="service" required>
+              <option value="">Help me choose</option>
+              <option>Everyday dentistry & Cleaning</option>
+              <option>Smile aesthetics & Veneers</option>
+              <option>Teeth alignment & Clear aligners</option>
+              <option>Restorative care & Fillings</option>
+              <option>Root canal treatment (3D)</option>
+              <option>Dental implants & Bridges</option>
+              <option>Children’s dentistry</option>
+            </select>
+          </label>
+          <label>Preferred date *
+            <input type="date" name="date" id="date" required>
+          </label>
+          <label class="full">Anything you’d like us to know?
+            <textarea rows="3" name="message" placeholder="Share your concerns, previous dental history, or convenient appointment times…"></textarea>
+          </label>
+          <button class="btn full" type="submit">Submit appointment request ↗</button>
+          <p class="formnote full">Demo only. Details are not transmitted or stored, and no real appointment is booked.</p>
+          <div class="status full" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- DEDICATED OFFICE LOCATIONS & MAPS -->
+    <section class="locations-section" id="locations">
+      <div class="wrap">
+        <div class="sectionhead">
+          <div>
+            <span class="eyebrow">Interactive Clinic Directory</span>
+            <h2>Our Three Office Locations.<br><em>Maps & Directions.</em></h2>
+          </div>
+          <p>Visit any of our three accessible practices across Malappuram district. Each location is equipped with modern diagnostics, sterilisation protocols, and welcoming private consult rooms.</p>
+        </div>
+
+        <div class="locations-grid">
+          <!-- 1. Edakkara -->
+          <article class="location-card featured-branch" id="location-edakkara">
+            <div>
+              <span class="loc-pill-badge">Primary Flagship Studio</span>
+              <h3>Edakkara Studio</h3>
+              <p class="loc-tagline">Comprehensive Family Care & 3D Diagnostics</p>
+              
+              <div class="loc-info-list">
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">📍</span>
+                  <div class="loc-info-content">
+                    <strong>Clinic Address</strong>
+                    <address>Demo Studio, Example Lane<br>Edakkara, Malappuram, Kerala 679331</address>
+                  </div>
+                </div>
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">🕒</span>
+                  <div class="loc-info-content">
+                    <strong>Consultation Hours</strong>
+                    <p>Monday–Saturday · 9:00 AM–7:00 PM<br><span class="loc-live-badge"><span class="pulse-dot"></span> Open Today</span></p>
+                  </div>
+                </div>
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">📞</span>
+                  <div class="loc-info-content">
+                    <strong>Direct Contact</strong>
+                    <p><a href="tel:+917907077376">+91 79070 77376</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="loc-map-wrap">
+                <iframe 
+                  title="Google Map of Edakkara Studio"
+                  src="https://www.google.com/maps?q=Edakkara,+Kerala+679331&output=embed"
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+
+              <div class="loc-card-actions">
+                <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Edakkara,+Kerala+679331" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Nilambur -->
+          <article class="location-card" id="location-nilambur">
+            <div>
+              <span class="loc-pill-badge">Smile Aesthetics Hub</span>
+              <h3>Nilambur Centre</h3>
+              <p class="loc-tagline">Smile Aesthetics, Aligners & Preventive Care</p>
+              
+              <div class="loc-info-list">
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">📍</span>
+                  <div class="loc-info-content">
+                    <strong>Clinic Address</strong>
+                    <address>Main Town Square, College Road<br>Nilambur, Malappuram, Kerala 679329</address>
+                  </div>
+                </div>
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">🕒</span>
+                  <div class="loc-info-content">
+                    <strong>Consultation Hours</strong>
+                    <p>Monday–Saturday · 9:30 AM–6:30 PM<br><span class="loc-live-badge"><span class="pulse-dot"></span> Open Today</span></p>
+                  </div>
+                </div>
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">📞</span>
+                  <div class="loc-info-content">
+                    <strong>Direct Contact</strong>
+                    <p><a href="tel:+917907077376">+91 79070 77376</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="loc-map-wrap">
+                <iframe 
+                  title="Google Map of Nilambur Centre"
+                  src="https://www.google.com/maps?q=Nilambur,+Kerala+679329&output=embed"
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+
+              <div class="loc-card-actions">
+                <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Nilambur,+Kerala+679329" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Perinthalmanna -->
+          <article class="location-card" id="location-perinthalmanna">
+            <div>
+              <span class="loc-pill-badge">Restorative Suite</span>
+              <h3>Perinthalmanna Suite</h3>
+              <p class="loc-tagline">Advanced Restorative, Implants & Rehabilitation</p>
+              
+              <div class="loc-info-list">
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">📍</span>
+                  <div class="loc-info-content">
+                    <strong>Clinic Address</strong>
+                    <address>Calicut Road, Near Bypass Junction<br>Perinthalmanna, Malappuram, Kerala 679322</address>
+                  </div>
+                </div>
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">🕒</span>
+                  <div class="loc-info-content">
+                    <strong>Consultation Hours</strong>
+                    <p>Monday–Saturday · 9:00 AM–7:00 PM<br><span class="loc-live-badge"><span class="pulse-dot"></span> Open Today</span></p>
+                  </div>
+                </div>
+                <div class="loc-info-item">
+                  <span class="loc-info-icon">📞</span>
+                  <div class="loc-info-content">
+                    <strong>Direct Contact</strong>
+                    <p><a href="tel:+917907077376">+91 79070 77376</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="loc-map-wrap">
+                <iframe 
+                  title="Google Map of Perinthalmanna Suite"
+                  src="https://www.google.com/maps?q=Perinthalmanna,+Kerala+679322&output=embed"
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+
+              <div class="loc-card-actions">
+                <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Perinthalmanna,+Kerala+679322" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSER LOOK EDITORIAL -->
+    <section class="expanded-section">
+      <div class="wrap editorial-split">
+        <div>
+          <span class="eyebrow">A Closer Look</span>
+          <h2>Let us understand your visit</h2>
+          <p class="lead">A constructive enquiry starts with a few simple details: which of our three locations suits you best, the care you are considering, and a preferred timing.</p>
+          <p>All contact details on this portfolio website are structured demonstrations. In a production environment, this connects directly to secure practice management systems.</p>
+        </div>
+        <figure>
+          <img loading="lazy" src="assets/dentist_patient_care.jpg" alt="Patient speaking with welcoming dental clinician">
+          <figcaption>Attentive consultations across Edakkara, Nilambur & Perinthalmanna</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap detail-columns">
+        <article>
+          <span class="eyebrow">01 /</span>
+          <h3>Choosing a service</h3>
+          <p>Select the closest match or choose “Help me choose”. You do not need a firm treatment diagnosis before initiating your consultation.</p>
+        </article>
+        <article>
+          <span class="eyebrow">02 /</span>
+          <h3>Planning your time</h3>
+          <p>A preferred date serves as a request. Our reception team will coordinate with your schedule to allocate appropriate consultation time.</p>
+        </article>
+        <article>
+          <span class="eyebrow">03 /</span>
+          <h3>Finding your clinic</h3>
+          <p>We provide full addresses, landmark descriptions, free parking guidance, and interactive Google Maps for our three centres in Edakkara, Nilambur, and Perinthalmanna.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- PROFESSIONAL FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="footgrid">
+        <div class="footbrand">
+          <div class="brand">
+            <span class="mark">✧</span>
+            DEMO<small>DENTAL STUDIO</small>
+          </div>
+          <p>Feel at home in your smile. Considered, compassionate dental care across three welcoming practices in Kerala — designed around your comfort and health.</p>
+          <div class="footcontact">
+            <a href="tel:+917907077376">📞 +91 79070 77376</a>
+            <a href="mailto:hello@demo.example">✉ hello@demo.example</a>
+          </div>
+        </div>
+
+        <div class="footcol">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#locations">Office Locations</a>
+          <a href="about.html">About Our Studio</a>
+          <a href="services.html">Services & Care</a>
+          <a href="team.html">Our Dentists</a>
+          <a href="gallery.html">Studio Gallery</a>
+          <a href="journal.html">Dental Journal</a>
+          <a href="faq.html">Questions & Answers</a>
+        </div>
+
+        <div class="footcol">
+          <h4>Our 3 Locations</h4>
+          <div class="footloc-item">
+            <strong>Edakkara Studio (Flagship)</strong>
+            <span>Demo Studio, Example Lane, Edakkara 679331</span>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Edakkara,+Kerala+679331" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+          </div>
+          <div class="footloc-item">
+            <strong>Nilambur Centre</strong>
+            <span>Main Town Square, College Rd, Nilambur 679329</span>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Nilambur,+Kerala+679329" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+          </div>
+          <div class="footloc-item">
+            <strong>Perinthalmanna Suite</strong>
+            <span>Calicut Road, Bypass Jcn, Perinthalmanna 679322</span>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Perinthalmanna,+Kerala+679322" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+          </div>
+        </div>
+
+        <div class="footcol">
+          <h4>Opening Hours</h4>
+          <p><strong>Edakkara & Perinthalmanna:</strong><br>Mon–Sat · 9:00 AM – 7:00 PM</p>
+          <p><strong>Nilambur Centre:</strong><br>Mon–Sat · 9:30 AM – 6:30 PM</p>
+          <p style="font-size:12px; opacity:0.8;"><em>Sundays: Emergency visits by appointment</em></p>
+          <a class="btn btn-sm" href="contact.html">Book a visit ↗</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <span>© 2026 DEMO Dental Studio. All rights reserved. Edakkara · Nilambur · Perinthalmanna.</span>
+        <span>Modern Healthcare Portfolio Demonstration · Verified Regional Practices</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

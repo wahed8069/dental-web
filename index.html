@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="DEMO — a beautifully considered dental studio across three locations in Edakkara, Nilambur, and Perinthalmanna.">
+  <meta name="theme-color" content="#0c2b2d">
+  <title>Home | DEMO Dental Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dental">
+  <div class="top">
+    <span>A FICTIONAL BRAND · A REAL DESIGN EXPERIENCE</span>
+    <span>✧</span>
+    <span>EDAKKARA · NILAMBUR · PERINTHALMANNA</span>
+  </div>
+
+  <header>
+    <nav class="wrap">
+      <a href="index.html" aria-current="page" class="logo" aria-label="DEMO Dental home">
+        <span class="mark">✧</span>
+        <span class="brand">DEMO<small>DENTAL STUDIO</small></span>
+      </a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="navlinks">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="#locations">Locations</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html" class="btn">Book a visit ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- COMPACT LOCATION SWITCHER BAR DIRECTLY BELOW NAVBAR -->
+  <nav class="location-switcher-bar" id="location-switcher" aria-label="Select Dental Studio Location">
+    <div class="wrap switcher-wrap">
+      <span class="switcher-label">Select Studio:</span>
+      <div class="loc-pills" role="tablist" aria-label="Studio Location Selector">
+        <button type="button" class="loc-pill active" role="tab" aria-selected="true" data-loc="edakkara" id="switcher-edakkara">
+          <span class="pill-dot"></span>
+          <span class="pill-title"><span class="pill-city">Edakkara</span><span class="pill-type"> Studio</span></span>
+          <span class="pill-badge">Primary Flagship</span>
+        </button>
+        <button type="button" class="loc-pill" role="tab" aria-selected="false" data-loc="nilambur" id="switcher-nilambur">
+          <span class="pill-dot"></span>
+          <span class="pill-title"><span class="pill-city">Nilambur</span><span class="pill-type"> Centre</span></span>
+          <span class="pill-badge">Smile Aesthetics</span>
+        </button>
+        <button type="button" class="loc-pill" role="tab" aria-selected="false" data-loc="perinthalmanna" id="switcher-perinthalmanna">
+          <span class="pill-dot"></span>
+          <span class="pill-title"><span class="pill-city">Perinthalmanna</span><span class="pill-type"> Suite</span></span>
+          <span class="pill-badge">Restorative & Implants</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO SECTION -->
+    <div class="hero wrap reveal" id="home">
+      <div class="hero-content">
+        <span class="eyebrow" id="hero-eyebrow">Primary Flagship Studio · Edakkara</span>
+        <h1 id="hero-title">Considered care.<br>A brighter <em>smile.</em></h1>
+        <p id="hero-desc">Welcome to our primary flagship dental practice in Edakkara. Designed with calm interiors, advanced 3D digital imaging, and unhurried consultations tailored for your entire family.</p>
+        
+        <div class="hero-actions">
+          <a class="btn" id="hero-primary-cta" href="contact.html?branch=edakkara">Book at Edakkara <span>↗</span></a>
+          <a class="btn btn-secondary" id="hero-secondary-cta" href="#locations">Explore Edakkara Studio <span>↓</span></a>
+        </div>
+
+        <!-- Compact Location Indicator -->
+        <div class="hero-locations-strip">
+          <div class="hero-loc-header">
+            <span class="hero-loc-label" id="hero-hub-label">Selected Studio Experience</span>
+            <span class="hero-loc-status"><span class="pulse-dot"></span> Accepting Patients</span>
+          </div>
+          <div class="hero-loc-cards">
+            <button type="button" class="hero-loc-card active" data-loc="edakkara" id="hero-btn-edakkara">
+              <span class="loc-badge">Primary Flagship</span>
+              <strong>Edakkara Studio</strong>
+              <p>Example Lane · 679331</p>
+              <span class="loc-status">Mon–Sat · 9AM–7PM</span>
+            </button>
+            <button type="button" class="hero-loc-card" data-loc="nilambur" id="hero-btn-nilambur">
+              <span class="loc-badge">Smile Aesthetics</span>
+              <strong>Nilambur Centre</strong>
+              <p>College Rd · 679329</p>
+              <span class="loc-status">Mon–Sat · 9:30–6:30</span>
+            </button>
+            <button type="button" class="hero-loc-card" data-loc="perinthalmanna" id="hero-btn-perinthalmanna">
+              <span class="loc-badge">Restorative Suite</span>
+              <strong>Perinthalmanna Suite</strong>
+              <p>Calicut Rd · 679322</p>
+              <span class="loc-status">Mon–Sat · 9AM–7PM</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="heroimg-wrap">
+        <div class="hero-float-badge badge-top" id="hero-badge-top">
+          <span class="float-icon">✧</span>
+          <div>
+            <strong id="badge-top-title">Flagship Practice</strong>
+            <small id="badge-top-sub">Example Lane · 679331</small>
+          </div>
+        </div>
+
+        <div class="heroimg">
+          <img id="hero-img" src="assets/hero_dentist.jpg" alt="Bright and modern operatory suite at Edakkara Flagship Studio" fetchpriority="high">
+          <span class="caption" id="hero-img-caption">Edakkara Flagship · Modern operatory & 3D diagnostics suite</span>
+        </div>
+
+        <div class="hero-float-badge badge-bottom" id="hero-badge-bottom">
+          <span class="float-icon">★</span>
+          <div>
+            <strong id="badge-bottom-title">4.9 / 5.0 Rating</strong>
+            <small id="badge-bottom-sub">Over 1,200+ Calm Visits</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STRIP BANNER -->
+    <div class="strip">
+      <div class="wrap" id="strip-content">
+        <span>✧ &nbsp; EDAKKARA PRIMARY FLAGSHIP STUDIO</span>
+        <span>✧ &nbsp; COMPREHENSIVE FAMILY DENTISTRY</span>
+        <span>✧ &nbsp; LOW-RADIATION 3D CONE-BEAM DIAGNOSTICS</span>
+      </div>
+    </div>
+
+    <!-- LOCATION SPOTLIGHT & CLINIC DETAILS SECTION -->
+    <section class="studio-spotlight-section" id="locations">
+      <div class="wrap">
+        <div class="spotlight-header">
+          <span class="eyebrow" id="spotlight-eyebrow">About Edakkara Studio</span>
+          <h2 id="spotlight-title">Our Flagship Space.<br><em>Built around your peace of mind.</em></h2>
+          <p class="lead" id="spotlight-lead">As DEMO Dental Studio’s primary flagship, our Edakkara practice sets the benchmark for gentle, clinical excellence across the Malappuram region.</p>
+          <p id="spotlight-desc">Equipped with hospital-grade sterilization protocols, low-radiation 3D radiovisiography, and private consult suites, Edakkara is designed from the ground up to dismantle dental apprehension.</p>
+        </div>
+
+        <div class="spotlight-grid">
+          <!-- Location Features -->
+          <div class="spotlight-features-col">
+            <h3 class="col-heading">Specialized Care & Highlights</h3>
+            <div class="spotlight-features" id="spotlight-features-list">
+              <div class="feature-item">
+                <span class="feature-icon">✦</span>
+                <div class="feature-body">
+                  <h4>3D Cutaway & Cone-Beam CT</h4>
+                  <p>Ultra-low-radiation digital diagnostics for precise root, canal, and nerve anatomy mapping.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">✦</span>
+                <div class="feature-body">
+                  <h4>Endodontic Care Suite</h4>
+                  <p>Gentle single-visit rotary root canal therapy utilizing electronic apex locators.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">✦</span>
+                <div class="feature-body">
+                  <h4>Family & Paediatric Lounge</h4>
+                  <p>Quiet recovery lounge and dedicated stress-free visit protocols for children and seniors.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Studio Direct Info Card -->
+          <div class="spotlight-info-card" id="spotlight-info-card">
+            <div class="info-card-header">
+              <span class="loc-badge" id="info-card-badge">Primary Flagship</span>
+              <h3 id="info-card-name">Edakkara Studio</h3>
+              <span class="info-status-live"><span class="pulse-dot"></span> Open Today</span>
+            </div>
+
+            <div class="info-details-list">
+              <div class="info-row">
+                <span class="info-icon">📍</span>
+                <div>
+                  <strong>Clinic Address</strong>
+                  <address id="info-address">Demo Studio, Example Lane, Edakkara, Malappuram, Kerala 679331</address>
+                </div>
+              </div>
+              <div class="info-row">
+                <span class="info-icon">🕒</span>
+                <div>
+                  <strong>Consultation Hours</strong>
+                  <p id="info-hours">Monday – Saturday · 9:00 AM – 7:00 PM (Emergency care on call)</p>
+                </div>
+              </div>
+              <div class="info-row">
+                <span class="info-icon">📞</span>
+                <div>
+                  <strong>Direct Contact</strong>
+                  <p><a id="info-phone" href="tel:+917907077376">+91 79070 77376</a> · <a id="info-email" href="mailto:edakkara@demo.example">edakkara@demo.example</a></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-card-actions">
+              <a class="btn" id="info-map-btn" href="https://www.google.com/maps/dir/?api=1&destination=Edakkara,+Kerala+679331" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+              <a class="btn btn-outline" id="info-book-btn" href="contact.html?branch=edakkara">Book Visit ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DYNAMIC STUDIO GALLERY SECTION -->
+    <section class="studio-gallery-section" id="studio-gallery">
+      <div class="wrap">
+        <div class="sectionhead">
+          <div>
+            <span class="eyebrow" id="gallery-eyebrow">Edakkara Spaces</span>
+            <h2 id="gallery-title">Inside the practice.<br><em>Curated for calm.</em></h2>
+          </div>
+          <p id="gallery-desc">Explore the treatment operatories, diagnostic suites, and patient spaces unique to Edakkara Studio.</p>
+        </div>
+
+        <div class="studio-gallery-grid" id="studio-gallery-grid">
+          <figure class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img id="gallery-img-0" src="assets/hero_dentist.jpg" alt="Edakkara Main Treatment Operatory" loading="lazy">
+            </div>
+            <figcaption>
+              <span class="gallery-tag" id="gallery-tag-0">Flagship Treatment</span>
+              <strong id="gallery-name-0">Main Operatory Suite</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img id="gallery-img-1" src="assets/clinic_treatment.jpg" alt="Edakkara 3D Digital Imaging Suite" loading="lazy">
+            </div>
+            <figcaption>
+              <span class="gallery-tag" id="gallery-tag-1">Precision Technology</span>
+              <strong id="gallery-name-1">3D Diagnostics & Planning</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img id="gallery-img-2" src="assets/clinic_lounge.jpg" alt="Edakkara Reception & Quiet Lounge" loading="lazy">
+            </div>
+            <figcaption>
+              <span class="gallery-tag" id="gallery-tag-2">Calm Environment</span>
+              <strong id="gallery-name-2">Patient Welcome Lounge</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO SECTION -->
+    <section>
+      <div class="wrap homeintro">
+        <span class="eyebrow">Welcome to DEMO Dental Studio</span>
+        <h2>Considered care.<br>A comfortable <em>experience.</em></h2>
+        <div>
+          <p>Explore our patient-centred approach to dentistry, meet our clinical team and discover spaces designed from the ground up around your wellbeing and peace of mind.</p>
+          <a class="textlink" href="about.html">Get to know us ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED SERVICES -->
+    <section class="soft">
+      <div class="wrap">
+        <div class="sectionhead">
+          <div>
+            <span class="eyebrow">Care Pathways</span>
+            <h2>Care, centred on you.</h2>
+          </div>
+          <a class="textlink" href="services.html">All services ↗</a>
+        </div>
+        <div class="featured">
+          <a class="homecard" href="services.html">
+            <span class="number">01 /</span>
+            <h3>Everyday dentistry</h3>
+            <p>A healthy foundation for every smile. Routine evaluations, ultrasonic cleaning, and preventive guidance.</p>
+            <span>Explore care ↗</span>
+          </a>
+          <a class="homecard" href="services.html">
+            <span class="number">02 /</span>
+            <h3>Smile aesthetics</h3>
+            <p>Explore what feels right for you. Discreet clear aligners, porcelain veneers, and gentle brightening.</p>
+            <span>Explore care ↗</span>
+          </a>
+          <a class="homecard" href="services.html">
+            <span class="number">03 /</span>
+            <h3>Family care</h3>
+            <p>Gentle care for every chapter. Stress-free visits designed for children, teens, and seniors alike.</p>
+            <span>Explore care ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SPOTLIGHT -->
+    <section>
+      <div class="wrap homeexperience">
+        <img id="exp-img" loading="lazy" src="assets/dentist_examining.jpg" alt="Clinician examining patient with precision optical loupes in Edakkara">
+        <div>
+          <span class="eyebrow" id="exp-eyebrow">Edakkara Studio Experience</span>
+          <h2 id="exp-title">Serene spaces.<br><em>Unhurried consultations.</em></h2>
+          <p id="exp-desc">Our Edakkara flagship is created from first principles to ease dental anxiety. Enjoy acoustic isolation, organic refreshments, and clinical evaluations that move entirely at your pace.</p>
+          <div class="quicklinks">
+            <a id="exp-link" href="contact.html?branch=edakkara">Plan your visit to Edakkara ↗</a>
+            <a href="team.html">Meet our clinical team ↗</a>
+            <a href="gallery.html">Explore the gallery ↗</a>
+            <a href="#locations">View clinic directions ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3D ROOT CANAL MODEL SECTION -->
+    <section class="root-canal-section" id="root-canal">
+      <div class="wrap">
+        <div class="sectionhead">
+          <div>
+            <span class="eyebrow">A Little Clarity · Interactive 3D Model</span>
+            <h2>Inside a tooth.<br><em>Animated 3D root canal guide.</em></h2>
+          </div>
+          <p>Explore our interactive, cutaway 3D tooth model. Watch each treatment stage animate in real time, rotate the tooth 360°, or step through the procedure stages at your own pace.</p>
+        </div>
+
+        <div class="root-canal-layout">
+          <!-- 3D Model Viewport Card -->
+          <div class="tooth-card">
+            <div class="tooth-card-header">
+              <span class="tooth-badge"><span class="pulse-dot"></span> Interactive 3D Cutaway</span>
+              <span class="tooth-stage-pill" id="tooth-stage-pill">Stage 1 of 5 · Anatomy</span>
+            </div>
+
+            <div class="tooth-viewport" id="tooth-viewport" aria-label="Interactive 3D tooth model">
+              <span class="model-hint">Drag to rotate 3D view</span>
+              <p class="tooth-fallback" id="tooth-fallback" hidden>Loading 3D model...</p>
+              
+              <div class="tooth-legend">
+                <span><i style="background:#f7f4e9"></i>Outer Enamel</span>
+                <span><i style="background:#e6c78f"></i>Dentine</span>
+                <span id="legend-pulp-item"><i id="legend-pulp-dot" style="background:#c0392b"></i>Infected Pulp</span>
+              </div>
+            </div>
+
+            <div class="tooth-controls-bar">
+              <label class="angle-control">
+                <span>Turn 3D Tooth:</span>
+                <input id="tooth-angle" type="range" min="-60" max="60" value="-12" aria-label="Rotate the tooth model in 3D">
+              </label>
+              <button type="button" id="tooth-play-toggle" class="btn-play-toggle" aria-pressed="true">
+                <span class="play-icon">⏸</span>
+                <span class="play-label">Pause Animation</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Procedure Stages & Step-by-Step Explanation -->
+          <div class="tooth-explanation">
+            <span class="eyebrow">Step-by-Step Procedure Stages</span>
+            <div class="stage-buttons" aria-label="Treatment stages">
+              <button type="button" data-stage="0" aria-pressed="true" class="active"><span>01</span>Inside the tooth</button>
+              <button type="button" data-stage="1" aria-pressed="false"><span>02</span>Access & remove</button>
+              <button type="button" data-stage="2" aria-pressed="false"><span>03</span>Clean & shape</button>
+              <button type="button" data-stage="3" aria-pressed="false"><span>04</span>Fill & seal</button>
+              <button type="button" data-stage="4" aria-pressed="false"><span>05</span>Restore tooth</button>
+            </div>
+
+            <div class="stage-progress" aria-hidden="true"><span id="stage-progress-bar"></span></div>
+
+            <h3 id="stage-title">Inside the tooth: Anatomy & Infection</h3>
+            <p id="stage-copy">The cutaway model reveals the healthy outer enamel and dentine protecting the inner pulp chamber and root canals. When deep decay or trauma introduces bacteria into this delicate space, the nerve tissue becomes inflamed (pulpitis), necessitating root canal treatment to prevent tooth loss.</p>
+
+            <div class="tooth-actions">
+              <button id="tooth-next-btn" class="btn" type="button">Next Stage <span>❯</span></button>
+              <button id="tooth-reset-btn" class="textlink" type="button">Restart from beginning</button>
+            </div>
+
+            <p class="model-note">Illustrative patient education. Modern root canal treatment is performed under gentle local anaesthetic with high-magnification optical loupes. Your clinician determines the exact restorative plan best suited to your tooth.</p>
+            <a class="textlink" href="https://www.nhs.uk/tests-and-treatments/root-canal-treatment/" target="_blank" rel="noopener noreferrer">Learn more from the NHS ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL SPLIT: CLOSER LOOK -->
+    <section class="expanded-section">
+      <div class="wrap editorial-split">
+        <div>
+          <span class="eyebrow">A Closer Look</span>
+          <h2>A place for every stage of your smile.</h2>
+          <p class="lead">Whether you are planning a first visit, exploring a particular concern, or looking for continuous family care, it all begins with an open conversation.</p>
+          <p>Get to know our approach before you arrive. Explore our treatments, discover our consultation experience, and feel fully prepared for your appointment.</p>
+        </div>
+        <figure>
+          <img loading="lazy" src="assets/aligners_clean.jpg" alt="Clear dental aligner application demonstration">
+          <figcaption>Discreet smile aesthetics and modern orthodontics</figcaption>
+        </figure>
+      </div>
+      <div class="wrap detail-columns">
+        <article>
+          <span class="eyebrow">01 /</span>
+          <h3>Preventive & family visits</h3>
+          <p>For patients seeking an introduction to the practice, a routine oral health assessment, or advice on daily care rituals. Bring your questions freely.</p>
+        </article>
+        <article>
+          <span class="eyebrow">02 /</span>
+          <h3>Restorative consultations</h3>
+          <p>For concerns regarding damaged enamel, worn fillings, or missing teeth. We explore durable, natural-looking options tailored to your bite.</p>
+        </article>
+        <article>
+          <span class="eyebrow">03 /</span>
+          <h3>Aesthetic & alignment</h3>
+          <p>For individuals considering subtle changes to the balance or alignment of their smile. Discuss realistic expectations, options, and timelines.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONSULTATION DETAIL -->
+    <section class="soft expanded-section">
+      <div class="wrap">
+        <span class="eyebrow">Thoughtful Details</span>
+        <h2>A clearer path from enquiry to care.</h2>
+        <div class="detail-columns">
+          <article>
+            <h3>Before you arrive</h3>
+            <p>Write down any questions or symptoms you would like to discuss. If available, bring previous dental records or current medication details.</p>
+          </article>
+          <article>
+            <h3>During your consultation</h3>
+            <p>Share what brought you in and any dental anxieties. Your clinician conducts a comprehensive check and explains findings in clear, jargon-free language.</p>
+          </article>
+          <article>
+            <h3>Before you leave</h3>
+            <p>Receive clear clarity regarding next appointments, transparent cost breakdowns, and personalised post-care guidance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM INTRO -->
+    <section class="expanded-section">
+      <div class="wrap editorial-split">
+        <figure>
+          <img loading="lazy" src="assets/dentist_patient_care.jpg" alt="Caring dentist consulting with smiling patient">
+          <figcaption>Attentive, patient-first dental consultations</figcaption>
+        </figure>
+        <div>
+          <span class="eyebrow">Behind the Experience</span>
+          <h2>People who take<br><em>time to listen.</em></h2>
+          <p>Beyond clinical expertise, we believe in authentic human care. Our dentists, hygienists, and support team ensure you are heard, comfortable, and never rushed.</p>
+          <p>Across our Edakkara, Nilambur, and Perinthalmanna clinics, our clinicians maintain ongoing advanced training in modern cosmetic, preventive, and endodontic treatments.</p>
+          <a class="textlink" href="team.html">Meet our team ↗</a><br><br>
+          <a class="textlink" href="philosophy.html">Explore our philosophy ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL HIGHLIGHTS -->
+    <section class="soft expanded-section">
+      <div class="wrap">
+        <div class="sectionhead">
+          <div>
+            <span class="eyebrow">From the Journal</span>
+            <h2>More to know.<br><em>More to feel good about.</em></h2>
+          </div>
+          <a class="textlink" href="journal.html">Explore all stories ↗</a>
+        </div>
+        <div class="story-grid">
+          <a href="journal-everyday.html">
+            <img loading="lazy" src="assets/clinic_treatment.jpg" alt="Clinical radiograph review and precision planning">
+            <span class="eyebrow">DEMO JOURNAL</span>
+            <h3>Small rituals, everyday confidence</h3>
+            <p>A thoughtful, science-backed approach to your daily oral care routine.</p>
+            <span class="textlink">Read story ↗</span>
+          </a>
+          <a href="journal-first-visit.html">
+            <img loading="lazy" src="assets/care_smile.jpg" alt="Friendly dental consultation and radiograph explanation">
+            <span class="eyebrow">DEMO JOURNAL</span>
+            <h3>Your first visit, made simple</h3>
+            <p>What to expect when joining our practice, and how to feel completely prepared.</p>
+            <span class="textlink">Read story ↗</span>
+          </a>
+          <a href="journal-personal.html">
+            <img loading="lazy" src="assets/aligners_clean.jpg" alt="Modern clear aligner orthodontic solutions">
+            <span class="eyebrow">DEMO JOURNAL</span>
+            <h3>A little more you</h3>
+            <p>Why your personal comfort and aesthetic goals belong at the centre of care.</p>
+            <span class="textlink">Read story ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="expanded-section">
+      <div class="wrap faqgrid">
+        <div>
+          <span class="eyebrow">More to Know</span>
+          <h2>A few useful<br><em>answers.</em></h2>
+        </div>
+        <div>
+          <details open>
+            <summary>Which office location should I visit?</summary>
+            <p>All three practices offer core preventive and general dentistry. Our Edakkara Studio is our primary flagship with 3D diagnostics; Nilambur specialises in smile aesthetics and clear aligners; Perinthalmanna features our advanced restorative and implant suite. Choose whichever location is most convenient for you.</p>
+          </details>
+          <details>
+            <summary>How do I get directions to each clinic?</summary>
+            <p>Scroll up to our <a href="#locations" style="text-decoration:underline; font-weight:600;">Office Locations</a> section where interactive Google Maps and one-click "Get Directions" buttons are available for Edakkara, Nilambur, and Perinthalmanna.</p>
+          </details>
+          <details>
+            <summary>Where do I start as a new patient?</summary>
+            <p>Explore our service offerings or choose "Help me choose" on our booking enquiry form. You can also review our visit guide before scheduling.</p>
+          </details>
+          <details>
+            <summary>Can I tour the clinics before committing?</summary>
+            <p>Yes. Visit our Gallery page to view our interiors, or drop by any of our three studios for an informal introductory consultation.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CALL TO ACTION -->
+    <section class="endcta wrap">
+      <span class="eyebrow" style="color:var(--ink-light)">Your Next Chapter</span>
+      <h2>READY WHEN <em>YOU ARE.</em></h2>
+      <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+        <a class="btn" href="contact.html">Book a consultation ↗</a>
+        <a class="btn btn-secondary" href="#locations">Find nearest clinic <span>↓</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- PROFESSIONAL FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="footgrid">
+        <div class="footbrand">
+          <div class="brand">
+            <span class="mark">✧</span>
+            DEMO<small>DENTAL STUDIO</small>
+          </div>
+          <p>Feel at home in your smile. Considered, compassionate dental care across three welcoming practices in Kerala — designed around your comfort and health.</p>
+          <div class="footcontact">
+            <a href="tel:+917907077376">📞 +91 79070 77376</a>
+            <a href="mailto:hello@demo.example">✉ hello@demo.example</a>
+          </div>
+        </div>
+
+        <div class="footcol">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="#locations">Office Locations</a>
+          <a href="about.html">About Our Studio</a>
+          <a href="services.html">Services & Care</a>
+          <a href="team.html">Our Dentists</a>
+          <a href="gallery.html">Studio Gallery</a>
+          <a href="journal.html">Dental Journal</a>
+          <a href="faq.html">Questions & Answers</a>
+        </div>
+
+        <div class="footcol">
+          <h4>Our 3 Locations</h4>
+          <div class="footloc-item">
+            <strong>Edakkara Studio (Flagship)</strong>
+            <span>Demo Studio, Example Lane, Edakkara 679331</span>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Edakkara,+Kerala+679331" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+          </div>
+          <div class="footloc-item">
+            <strong>Nilambur Centre</strong>
+            <span>Main Town Square, College Rd, Nilambur 679329</span>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Nilambur,+Kerala+679329" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+          </div>
+          <div class="footloc-item">
+            <strong>Perinthalmanna Suite</strong>
+            <span>Calicut Road, Bypass Jcn, Perinthalmanna 679322</span>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Perinthalmanna,+Kerala+679322" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+          </div>
+        </div>
+
+        <div class="footcol">
+          <h4>Opening Hours</h4>
+          <p><strong>Edakkara & Perinthalmanna:</strong><br>Mon–Sat · 9:00 AM – 7:00 PM</p>
+          <p><strong>Nilambur Centre:</strong><br>Mon–Sat · 9:30 AM – 6:30 PM</p>
+          <p style="font-size:12px; opacity:0.8;"><em>Sundays: Emergency visits by appointment</em></p>
+          <a class="btn btn-sm" href="contact.html">Book a visit ↗</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <span>© 2026 DEMO Dental Studio. All rights reserved. Edakkara · Nilambur · Perinthalmanna.</span>
+        <span>Modern Healthcare Portfolio Demonstration · Verified Regional Practices</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="locations-data.js"></script>
+  <script src="app.js"></script>
+  <script type="module" src="root-canal.js"></script>
+</body>
+</html>

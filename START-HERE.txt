@@ -1,0 +1,26 @@
+HOSTING GUIDE / ഹോസ്റ്റ് ചെയ്യാനുള്ള നിർദേശം
+
+This is a complete static HTML/CSS/JavaScript website. No build step, Node.js server, database, or ChatGPT login is required.
+
+1. Extract this ZIP file.
+2. Upload index.html and ALL other files/folders together into your domain's document root (often public_html). Keep assets/ and vendor/ folder structures intact.
+3. index.html must be directly inside the selected document root, not inside an extra ZIP-name folder.
+4. Point your domain to your hosting provider using the exact DNS records shown in that provider's dashboard. Domain registration alone does not provide hosting.
+5. Enable HTTPS through your host. JavaScript files must be served with a JavaScript MIME type. Use a modern browser with WebGL for the dental 3D animation.
+6. Open the domain and check the home page, separate pages, menu, images and demo form.
+
+ZIP extract ചെയ്ത ശേഷം index.html ഉൾപ്പെടെ എല്ലാ files/folders-ഉം hosting-ലെ public_html (അല്ലെങ്കിൽ domain document root) folder-ലേക്ക് upload ചെയ്യുക. assets/vendor folder പേരുകൾ മാറ്റരുത്. Domain DNS hosting provider തരുന്ന വിവരങ്ങൾ അനുസരിച്ച് connect ചെയ്യുക.
+
+For a static hosting service: upload the extracted website directory as the publish directory; no build command is needed. This is NOT a WordPress theme and should not be uploaded through the WordPress theme installer.
+
+To preview on a computer with Python installed: run `python -m http.server 8000` in this folder and open http://localhost:8000 . Double-clicking index.html uses file:// and may prevent the dental JavaScript modules from loading.
+
+DEMO LIMITATIONS
+- All business details, staff profiles and contacts are demo placeholders.
+- Appointment forms do NOT send email, save enquiries or book real appointments. A backend/form service must be connected for real bookings.
+- Dental 3D is a simplified educational model, not a clinical simulation. A text fallback is provided when WebGL is unavailable.
+- Photos are illustrative stock/reference photos, not actual team portraits or client results. Replace with your own business assets for a live client site.
+- Images, styles, scripts, and the dental Three.js library are included locally. Three.js license is in vendor/THREE-LICENSE.txt where applicable.
+- Keep your existing site's backup before replacing files. If you host both demos on one account, use separate domains, subdomains, or subfolders.
+
+Latest export includes the additional landing-page content and scroll animations. Dental export also includes root canal 3D animation and controls. Browser visual testing was not available in the creation environment.
