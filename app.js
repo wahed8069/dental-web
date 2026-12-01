@@ -21,7 +21,8 @@ if (menu && nav) {
   });
 }
 
-// Booking form initialization
+// Booking form initialization & WhatsApp submission
+const CLINIC_WHATSAPP_NUMBER = '917907077376';
 const form = document.querySelector('#bookingform');
 if (form) {
   const date = document.querySelector('#date');
@@ -32,19 +33,65 @@ if (form) {
   const params = new URLSearchParams(window.location.search);
   const service = params.get('service');
   const branch = params.get('branch');
-  
-  if (service && document.querySelector('#service')) {
-    document.querySelector('#service').value = service;
+
+  const serviceSelect = document.querySelector('#service');
+  if (service && serviceSelect) {
+    const query = service.trim().toLowerCase();
+    const matchedOption = [...serviceSelect.options].find(opt =>
+      opt.value && (opt.value.toLowerCase() === query || opt.textContent.toLowerCase().includes(query))
+    );
+    if (matchedOption) {
+      serviceSelect.value = matchedOption.value;
+    }
   }
   if (branch && document.querySelector('#branch')) {
     document.querySelector('#branch').value = branch;
   }
-  
+
   form.addEventListener('submit', e => {
     e.preventDefault();
+    const formData = new FormData(form);
+    const name = String(formData.get('name') || '').trim();
+    const phone = String(formData.get('phone') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const branchSelect = form.querySelector('#branch');
+    const branchLabel = branchSelect && branchSelect.selectedIndex >= 0
+      ? branchSelect.options[branchSelect.selectedIndex].text
+      : String(formData.get('branch') || '').trim();
+    const selectedService = String(formData.get('service') || '').trim();
+    const preferredDate = String(formData.get('date') || '').trim();
+    const notes = String(formData.get('message') || '').trim();
+
+    const messageLines = [
+      'Hello DEMO Dental Studio, I would like to book an appointment:',
+      '',
+      `*Name:* ${name}`,
+      ...(phone ? [`*Phone:* ${phone}`] : []),
+      `*Email:* ${email}`,
+      `*Clinic Location:* ${branchLabel}`,
+      `*Service:* ${selectedService}`,
+      `*Preferred Date:* ${preferredDate}`,
+      ...(notes ? [`*Notes:* ${notes}`] : [])
+    ];
+
+    const whatsappUrl = `https://wa.me/${CLINIC_WHATSAPP_NUMBER}?text=${encodeURIComponent(messageLines.join('\n'))}`;
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+
     const status = document.querySelector('.status');
     if (status) {
-      status.textContent = 'Thank you! Your demo request has been received. This is a demonstration website; no personal details were transmitted or stored, and no real appointment is booked.';
+      const link = document.createElement('a');
+      link.href = whatsappUrl;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = 'Open WhatsApp directly ↗';
+      link.style.fontWeight = '700';
+      link.style.textDecoration = 'underline';
+
+      status.replaceChildren(
+        document.createTextNode('Opening WhatsApp with your appointment request. If it did not open automatically, '),
+        link,
+        document.createTextNode('.')
+      );
       status.classList.add('show');
       status.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }

@@ -75,10 +75,13 @@
 
         <form id="bookingform">
           <label>Your full name *
-            <input name="name" autocomplete="name" required placeholder="e.g. Anjali Nair">
+            <input name="name" id="name" autocomplete="name" required placeholder="e.g. Anjali Nair">
+          </label>
+          <label>Phone / WhatsApp number *
+            <input name="phone" id="phone" type="tel" required autocomplete="tel" placeholder="e.g. +91 98765 43210">
           </label>
           <label>Email address *
-            <input name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+            <input name="email" id="email" type="email" required autocomplete="email" placeholder="you@example.com">
           </label>
           <label>Preferred clinic location *
             <select name="branch" id="branch" required>
@@ -89,7 +92,7 @@
           </label>
           <label>Service of interest *
             <select name="service" id="service" required>
-              <option value="">Help me choose</option>
+              <option value="">Select a service…</option>
               <option>Everyday dentistry & Cleaning</option>
               <option>Smile aesthetics & Veneers</option>
               <option>Teeth alignment & Clear aligners</option>
@@ -97,16 +100,17 @@
               <option>Root canal treatment (3D)</option>
               <option>Dental implants & Bridges</option>
               <option>Children’s dentistry</option>
+              <option>Help me choose</option>
             </select>
           </label>
           <label>Preferred date *
             <input type="date" name="date" id="date" required>
           </label>
           <label class="full">Anything you’d like us to know?
-            <textarea rows="3" name="message" placeholder="Share your concerns, previous dental history, or convenient appointment times…"></textarea>
+            <textarea rows="3" name="message" id="message" placeholder="Share your concerns, previous dental history, or convenient appointment times…"></textarea>
           </label>
-          <button class="btn full" type="submit">Submit appointment request ↗</button>
-          <p class="formnote full">Demo only. Details are not transmitted or stored, and no real appointment is booked.</p>
+          <button class="btn full" type="submit">Send booking via WhatsApp ↗</button>
+          <p class="formnote full">Submitting opens WhatsApp with your appointment request pre-filled for our central desk (+91 79070 77376).</p>
           <div class="status full" role="status" aria-live="polite"></div>
         </form>
       </div>
