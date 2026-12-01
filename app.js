@@ -22,7 +22,7 @@ if (menu && nav) {
 }
 
 // Booking form initialization & WhatsApp submission
-const CLINIC_WHATSAPP_NUMBER = '917907077376';
+const CLINIC_WHATSAPP_NUMBER = '918589026612';
 const form = document.querySelector('#bookingform');
 if (form) {
   const date = document.querySelector('#date');
